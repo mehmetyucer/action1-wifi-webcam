@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.pcap
+*.pcapng
+*.xml
+*.jpg
+*.jpeg
+*.png
+*.log
+downloads/
+UnityCapture/
+webcam_settings.json
